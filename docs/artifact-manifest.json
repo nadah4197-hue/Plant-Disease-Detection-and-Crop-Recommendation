@@ -1,0 +1,690 @@
+[
+  {
+    "source": "Planet Disease Model/static/corn-1.jpg",
+    "destination": "plant_disease_detection/static/corn-1.jpg",
+    "size": 450367,
+    "drive_id": "1QdFMWkyFjoinYjjg6FplOQ87Mvltdz3v",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/corn-index.jpg",
+    "destination": "plant_disease_detection/static/corn-index.jpg",
+    "size": 371048,
+    "drive_id": "1BLIv1VjIpWfZDcoNi_ZZQE3Opuh9UJL5",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/corn-section1.jpg",
+    "destination": "plant_disease_detection/static/corn-section1.jpg",
+    "size": 641238,
+    "drive_id": "1pCOCtXnyoA5-yAZE09BRH9hr7P5pWvwG",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/cotton-300947_1920.jpg",
+    "destination": "plant_disease_detection/static/cotton-300947_1920.jpg",
+    "size": 738507,
+    "drive_id": "1DlBC62vzQJRvtHn65n1fRq7labAfYktT",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/cotton-3493506_1920.jpg",
+    "destination": "plant_disease_detection/static/cotton-3493506_1920.jpg",
+    "size": 312433,
+    "drive_id": "16oZqEHi1H3o8AJKbJig9-m58nehKA0Yc",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/cotton-plant-leaves-1.jpg",
+    "destination": "plant_disease_detection/static/cotton-plant-leaves-1.jpg",
+    "size": 126420,
+    "drive_id": "1vDSw8twG_K-3HGuJ8nL_ORpEjOVMQ_uz",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/cotton-plant-leaves-1583597_1920.jpg",
+    "destination": "plant_disease_detection/static/cotton-plant-leaves-1583597_1920.jpg",
+    "size": 609083,
+    "drive_id": "1dzcn-luTZCQb1HJc6gFEztBZdbjYNYGT",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/cotton.jpg",
+    "destination": "plant_disease_detection/static/cotton.jpg",
+    "size": 437592,
+    "drive_id": "15TOLqnE1Qh7QCPyLSyd15gVF5xRmS6Xm",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/grapes-1.jpg",
+    "destination": "plant_disease_detection/static/grapes-1.jpg",
+    "size": 542489,
+    "drive_id": "1QlMd5RLk3wVv_cs5qDEvUGA3f26VGv6F",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/grapes-2.jpg",
+    "destination": "plant_disease_detection/static/grapes-2.jpg",
+    "size": 409781,
+    "drive_id": "1u9SxZQLHFYy8nLyBy3FD9APAUgWUGmz8",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/grapes-2673874_1920.jpg",
+    "destination": "plant_disease_detection/static/grapes-2673874_1920.jpg",
+    "size": 340135,
+    "drive_id": "1QzQJPU69gricAEmetWmbGpnsc60qxCBS",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/grapes.jpg",
+    "destination": "plant_disease_detection/static/grapes.jpg",
+    "size": 381971,
+    "drive_id": "1QHBUsi1f4FFn_NcI8jdp9cTU6wQk18Du",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/home1.jpg",
+    "destination": "plant_disease_detection/static/home1.jpg",
+    "size": 42511,
+    "drive_id": "1bfCd1HnN5xN-hy5OCFnLjLMzVxgBy9QX",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/output.jpg",
+    "destination": "plant_disease_detection/static/output.jpg",
+    "size": 496645,
+    "drive_id": "15gw8eLidZfThEhbQecJeKxUz2zN-E2i2",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/outputback.jpg",
+    "destination": "plant_disease_detection/static/outputback.jpg",
+    "size": 411970,
+    "drive_id": "1cACVsMeY6K3nkyPeQRFwujXRVnGV9Xz2",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/potato1.jpg",
+    "destination": "plant_disease_detection/static/potato1.jpg",
+    "size": 780938,
+    "drive_id": "1eSqG_9Fel26_3pZBAbdJDR3fA0Wzb56B",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/potato2.jpg",
+    "destination": "plant_disease_detection/static/potato2.jpg",
+    "size": 499534,
+    "drive_id": "1htngKok-Vn_5A7jZ0Cf46HBllnk-Mgrk",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/to1.jpg",
+    "destination": "plant_disease_detection/static/to1.jpg",
+    "size": 518626,
+    "drive_id": "19BVXhPttnNHsosvk9ODfRiC9C14CUM0o",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/to2.jpg",
+    "destination": "plant_disease_detection/static/to2.jpg",
+    "size": 278213,
+    "drive_id": "1C5OZgOUEapsxyix7EKk2NPbzXJt5yobB",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/to3.jpg",
+    "destination": "plant_disease_detection/static/to3.jpg",
+    "size": 534943,
+    "drive_id": "14AWsdxhhUz8GwgOFV9fceVN7Pdzdwyba",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/to4.jpg",
+    "destination": "plant_disease_detection/static/to4.jpg",
+    "size": 425255,
+    "drive_id": "11OjLuvmugRpUD8zKRqMY0IriIJ925XMZ",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/qena.png",
+    "destination": "plant_disease_detection/static/images/qena.png",
+    "size": 1443996,
+    "drive_id": "1wgm6hOl3PJbwBxy6nynlooTKVxJEnmIh",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/Gharbia.png",
+    "destination": "plant_disease_detection/static/images/Gharbia.png",
+    "size": 1515044,
+    "drive_id": "1hhpTn6CBRP-qEbiq8GRib2OlawniDS9M",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/luxor.png",
+    "destination": "plant_disease_detection/static/images/luxor.png",
+    "size": 1625884,
+    "drive_id": "1h8uMjSEOyVId6wuThqvOTTJit3yCB-8f",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/aswan.png",
+    "destination": "plant_disease_detection/static/images/aswan.png",
+    "size": 1627966,
+    "drive_id": "1cx0ngXxNRyCtnAIDGh3dGWr89W5L9eGF",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/ismaelia.png",
+    "destination": "plant_disease_detection/static/images/ismaelia.png",
+    "size": 1557105,
+    "drive_id": "1OFRmvGZqejWQ1k8Jgmm32e3aNzZ8SiIz",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/Sharqia.png",
+    "destination": "plant_disease_detection/static/images/Sharqia.png",
+    "size": 1592488,
+    "drive_id": "1yfHcmF74rPV1K848-iPCb1Bx_HdiZVj2",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/behira.png",
+    "destination": "plant_disease_detection/static/images/behira.png",
+    "size": 1651783,
+    "drive_id": "1wC2MIAmzZc7jA2tYY2OWebeTyBDIkHbt",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/alminya.png",
+    "destination": "plant_disease_detection/static/images/alminya.png",
+    "size": 1322750,
+    "drive_id": "1cWy6KOkBAbp9ZPv3gXlQZQmP45SZxr-q",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/fayom.png",
+    "destination": "plant_disease_detection/static/images/fayom.png",
+    "size": 1528771,
+    "drive_id": "1RwpJnQ6lxtQsUtExwMNHPzKoMc5kFOuv",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/kafr.png",
+    "destination": "plant_disease_detection/static/images/kafr.png",
+    "size": 1345613,
+    "drive_id": "1TzKhEMJBeBOmoDeDP3Az6dUiC32d9zT8",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/kafr.webp",
+    "destination": "plant_disease_detection/static/images/kafr.webp",
+    "size": 484682,
+    "drive_id": "1PTuI9e4oMi-iybCg0CsD5GdIS90LS_dP",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/alfayom.webp",
+    "destination": "plant_disease_detection/static/images/alfayom.webp",
+    "size": 598026,
+    "drive_id": "1SjiRBImtG6KXHn686AG6IZlhbLB_ysTb",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/alminya.webp",
+    "destination": "plant_disease_detection/static/images/alminya.webp",
+    "size": 510884,
+    "drive_id": "1tu2zqggAgvEMDwzcJOvyuy7swJm8vCTV",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/banner-bg.jpg",
+    "destination": "plant_disease_detection/static/images/banner-bg.jpg",
+    "size": 22673,
+    "drive_id": "17hXC0QmCyn_CNGsrb29W3U-o0z93ieRZ",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/close.png",
+    "destination": "plant_disease_detection/static/images/close.png",
+    "size": 280,
+    "drive_id": "17jj_Ml5Ysf7yh54poFXPIwCqab4eZ61U",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/contact-info-01.png",
+    "destination": "plant_disease_detection/static/images/contact-info-01.png",
+    "size": 2254,
+    "drive_id": "1RvveG5jW76sEu6_TBIKZSuk3RiZ12cRf",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/contact-info-02.png",
+    "destination": "plant_disease_detection/static/images/contact-info-02.png",
+    "size": 2281,
+    "drive_id": "148UXLHbIZ_JQc0soj_HS3DaZpc1RMzFA",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/contact-info-03.png",
+    "destination": "plant_disease_detection/static/images/contact-info-03.png",
+    "size": 2385,
+    "drive_id": "1ZQFfg2dkei86_9INmKWfcrQqrTgyE6Ga",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/cr_1.jpg",
+    "destination": "plant_disease_detection/static/images/cr_1.jpg",
+    "size": 637485,
+    "drive_id": "1ecMFuo-IEtAIKS0ljDHKX_EbESFbnwp2",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/dotted-map-bg.png",
+    "destination": "plant_disease_detection/static/images/dotted-map-bg.png",
+    "size": 47879,
+    "drive_id": "11IwfLNaTFStiWOLHGobBFdKVB2fxL7IN",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/features-icon-1.png",
+    "destination": "plant_disease_detection/static/images/features-icon-1.png",
+    "size": 2029,
+    "drive_id": "1LV6lQKDlDK6WvRZn4evKA453LJXwwXQW",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/front1.jpg",
+    "destination": "plant_disease_detection/static/images/front1.jpg",
+    "size": 304144,
+    "drive_id": "1W-PGF3eJpzQSwa1nIo4yzJdbXAAtmnlg",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/front2.jpg",
+    "destination": "plant_disease_detection/static/images/front2.jpg",
+    "size": 292253,
+    "drive_id": "1rsY5da8v-Mk-aqLaJYyZVNrrK7C_jBgK",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/FRONT11.jpg",
+    "destination": "plant_disease_detection/static/images/FRONT11.jpg",
+    "size": 25298,
+    "drive_id": "1eruNjfqXIvljqjUD9Gw0wnEjPNFTmBeD",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/FRONT12.jpg",
+    "destination": "plant_disease_detection/static/images/FRONT12.jpg",
+    "size": 29983,
+    "drive_id": "1etTLqVq9uDhKa9d_U4bvVyKvLs8eV-JV",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/FRONT13.jpg",
+    "destination": "plant_disease_detection/static/images/FRONT13.jpg",
+    "size": 56332,
+    "drive_id": "1TMJ8i_4lC9Qr0STD1xV81siSZCE8n29L",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/FRONT14.jpg",
+    "destination": "plant_disease_detection/static/images/FRONT14.jpg",
+    "size": 52146,
+    "drive_id": "1IzoCBXeg0MFMpX1VXmRarLupZIlupRJV",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/H1.jpg",
+    "destination": "plant_disease_detection/static/images/H1.jpg",
+    "size": 199381,
+    "drive_id": "1U2l0MsX8lrMED1lb6ZNyggEJLq3IIAnH",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/H2.jpg",
+    "destination": "plant_disease_detection/static/images/H2.jpg",
+    "size": 286864,
+    "drive_id": "1Ipzen4KD2ujM-uFopz4ldcw7NpLK0azK",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/H3.jpg",
+    "destination": "plant_disease_detection/static/images/H3.jpg",
+    "size": 410867,
+    "drive_id": "1wPfkFOO-ssyke2ypO197BdprOK-gHXDu",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/H5.jpg",
+    "destination": "plant_disease_detection/static/images/H5.jpg",
+    "size": 219714,
+    "drive_id": "1baWxzsJPNwCUVscjvZ2hLkaz4984GGBr",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/home1.jpg",
+    "destination": "plant_disease_detection/static/images/home1.jpg",
+    "size": 42511,
+    "drive_id": "1Ss5G9R8YnfoL25TJlQwlCSpA-EgeM7ew",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/home2.jpg",
+    "destination": "plant_disease_detection/static/images/home2.jpg",
+    "size": 34618,
+    "drive_id": "1ZYJrIyrqq8WUSuWNQvShASMidiwuo_Q8",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/home3.jpg",
+    "destination": "plant_disease_detection/static/images/home3.jpg",
+    "size": 49484,
+    "drive_id": "1pkayiq2EkAn3_0GkycrK2nm2_wGm40M-",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/loading.gif",
+    "destination": "plant_disease_detection/static/images/loading.gif",
+    "size": 8476,
+    "drive_id": "1O77_O1iGdcoEhyxlmHQujYdMEjmW82k6",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/next.png",
+    "destination": "plant_disease_detection/static/images/next.png",
+    "size": 1350,
+    "drive_id": "1bhPKKgGUk93sBjje4UDrePNuds6TgzKU",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/prev.png",
+    "destination": "plant_disease_detection/static/images/prev.png",
+    "size": 1360,
+    "drive_id": "1-iL7LrrR671C8cQF5wyJbX9Aw5vnFXYg",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/service-item-01.png",
+    "destination": "plant_disease_detection/static/images/service-item-01.png",
+    "size": 2289,
+    "drive_id": "1ZjcrJaetnnfeKvXbd3NKy2otioURdg-9",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/slide-01.jpg",
+    "destination": "plant_disease_detection/static/images/slide-01.jpg",
+    "size": 44415,
+    "drive_id": "1snFLLYOhexAEojZvlj-ja9nSr9DW92lF",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/slide-02.jpg",
+    "destination": "plant_disease_detection/static/images/slide-02.jpg",
+    "size": 46372,
+    "drive_id": "1YcaSPTIbYm-yX7fxSM8sniFRElYeT4vd",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/images/slide-03.jpg",
+    "destination": "plant_disease_detection/static/images/slide-03.jpg",
+    "size": 34209,
+    "drive_id": "1ViPfMPlM9SaJSZuVRdd6QNHuAVMqMZah",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/Flaticon.woff",
+    "destination": "plant_disease_detection/static/fonts/Flaticon.woff",
+    "size": 9608,
+    "drive_id": "1DL4_KKUtVQliV29j1vvwgVa9NYyQ-YvX",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/flexslider-icon.eot",
+    "destination": "plant_disease_detection/static/fonts/flexslider-icon.eot",
+    "size": 2082,
+    "drive_id": "1jvjmUUcPvnZpnIjpz9aGgpyJV9yw-LbQ",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/flexslider-icon.svg",
+    "destination": "plant_disease_detection/static/fonts/flexslider-icon.svg",
+    "size": 2334,
+    "drive_id": "1BAcX47qG8OliK_EKwcMMmRAlKs8ISPDU",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/flexslider-icon.ttf",
+    "destination": "plant_disease_detection/static/fonts/flexslider-icon.ttf",
+    "size": 1892,
+    "drive_id": "1V7RMXviao1KqTm68baz2kmfFxn8fWl3h",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/flexslider-icon.woff",
+    "destination": "plant_disease_detection/static/fonts/flexslider-icon.woff",
+    "size": 1268,
+    "drive_id": "1xHYrajy7Vz17cJ0MgrM-vGSspHNvb9Az",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/fontawesome-webfont.eot",
+    "destination": "plant_disease_detection/static/fonts/fontawesome-webfont.eot",
+    "size": 60767,
+    "drive_id": "1zD2mZ_boYcx9ja3f_IKmszxTg06cUx_z",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/fontawesome-webfont.svg",
+    "destination": "plant_disease_detection/static/fonts/fontawesome-webfont.svg",
+    "size": 313398,
+    "drive_id": "1V2uYDRhJbdO-0FayXhTVZheZ0VIlP9-C",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/fontawesome-webfont.ttf",
+    "destination": "plant_disease_detection/static/fonts/fontawesome-webfont.ttf",
+    "size": 122092,
+    "drive_id": "1gx3i6GKxlqt4O5iqk87gy1J3ohK2kTb9",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/fontawesome-webfont.woff",
+    "destination": "plant_disease_detection/static/fonts/fontawesome-webfont.woff",
+    "size": 71508,
+    "drive_id": "19AJs3vwJWlCW1D2_1xeeEbx2DNGf9Bt-",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/fontawesome-webfont.woff2",
+    "destination": "plant_disease_detection/static/fonts/fontawesome-webfont.woff2",
+    "size": 56780,
+    "drive_id": "1Afeoqj9C1NyOvZXzWe25zT6UeS9qMsra",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/FontAwesome.otf",
+    "destination": "plant_disease_detection/static/fonts/FontAwesome.otf",
+    "size": 93888,
+    "drive_id": "1uwnqUDQ7qPS-YY6CSS-ZFza5SuxAtE12",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/slick.eot",
+    "destination": "plant_disease_detection/static/fonts/slick.eot",
+    "size": 2048,
+    "drive_id": "1i2dipy0ifjkIb2KNeJ9vp3W4TKbdNh2Z",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/slick.svg",
+    "destination": "plant_disease_detection/static/fonts/slick.svg",
+    "size": 2152,
+    "drive_id": "1PKD_KQLmEJH1LIfW9_QRUHHrnnP6fIkb",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/slick.ttf",
+    "destination": "plant_disease_detection/static/fonts/slick.ttf",
+    "size": 1892,
+    "drive_id": "1ytRjhMnWue-0A4SeyKeLUyst--B-bgyV",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/static/fonts/slick.woff",
+    "destination": "plant_disease_detection/static/fonts/slick.woff",
+    "size": 1380,
+    "drive_id": "1BJbLaWanyJyifxz86zyL7eM9Fdm76q1q",
+    "group": "static",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/AG_Corn_Plant_VGG19 .h5",
+    "destination": "plant_disease_detection/AG_Corn_Plant_VGG19 .h5",
+    "size": 81392776,
+    "drive_id": "1YVTgsyB4FAtDD3-mYGQmK5gxHaQvUQIR",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/AG_COTTON_plant_VGG19.h5",
+    "destination": "plant_disease_detection/AG_COTTON_plant_VGG19.h5",
+    "size": 81392736,
+    "drive_id": "13QOG2Af4rqG-sJXB6MCCLeQ4Iy7PuKr9",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/AI_Grape.h5",
+    "destination": "plant_disease_detection/AI_Grape.h5",
+    "size": 6907112,
+    "drive_id": "1ySpuIl7xK4JHWGH7thbV2Ion37WqOkwq",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/AI_Potato_VGG19.h5",
+    "destination": "plant_disease_detection/AI_Potato_VGG19.h5",
+    "size": 81091680,
+    "drive_id": "1z_XmpXlbgAJRVgKqAnqZxuZlCgw3mCeo",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/AI_Tomato_model_inception.h5",
+    "destination": "plant_disease_detection/AI_Tomato_model_inception.h5",
+    "size": 94213960,
+    "drive_id": "1WdZo5AJkXLKpGL8ycKoy3J5pdOF3HUqX",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/Crop_Recomandation_RF.pkl",
+    "destination": "plant_disease_detection/Crop_Recomandation_RF.pkl",
+    "size": 3546198,
+    "drive_id": "1m2raPbCkI2yqls_ghHMoPqfpOlYbmETR",
+    "group": "model",
+    "required": true
+  },
+  {
+    "source": "Planet Disease Model/Crop_Recomandation_SVC.pkl",
+    "destination": "plant_disease_detection/Crop_Recomandation_SVC.pkl",
+    "size": 140570,
+    "drive_id": "1LanhRsMOmgqd9uFG7BwMldsafWsAtbn4",
+    "group": "model",
+    "required": false
+  },
+  {
+    "source": "Planet Disease Model/Crop_Recomandation.pkl",
+    "destination": "plant_disease_detection/Crop_Recomandation.pkl",
+    "size": 4405,
+    "drive_id": "1Esnxey03jTTStlaIJaT8rMEy65HdXISV",
+    "group": "model",
+    "required": false
+  },
+  {
+    "source": "SmartCrop-master/model.pkl",
+    "destination": "crop_recommendation/model.pkl",
+    "size": 4857,
+    "drive_id": "17kmWTJHq3ls7dxI7mLROilPKN7phhcTu",
+    "group": "model",
+    "required": true
+  }
+]
