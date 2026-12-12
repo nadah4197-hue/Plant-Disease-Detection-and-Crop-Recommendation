@@ -1,19 +1,29 @@
 # Plant Disease Detection & Crop Recommendation
 
-Agricultural AI graduation-project prototype combining image classification and soil/climate-based crop recommendation.
+Agricultural AI graduation-project prototype combining deep learning for crop-specific disease classification and machine learning for crop selection.
 
-## Overview
+## Features and implementation
 
-- Flask-based plant disease detection for corn, cotton, grape, potato and tomato.
-- Keras models: VGG19 indicated by the corn, cotton and potato filenames; Inception indicated by the tomato filename. Grape architecture is not yet verified.
-- Random Forest inference for 22 crop labels using nitrogen, phosphorus, potassium, temperature, humidity, pH and rainfall.
-- Separate SmartCrop Streamlit prototype with a StandardScaler/Gaussian Naive Bayes training pipeline and evaluation utilities.
-- Original Flask account/subscription records use SQLAlchemy and SQL Server.
+| Component | Implementation |
+|---|---|
+| Plant disease classification | Flask, OpenCV, Keras; corn, cotton, grape, potato, tomato |
+| Crop recommendation | Random Forest inference; 7 soil/weather features and 22 crop labels |
+| SmartCrop | Separate Streamlit prototype; StandardScaler + Gaussian Naive Bayes training |
+| Account records | Flask-Login, SQLAlchemy, original SQL Server database configuration |
 
-## Repository status
+The Flask inference code resizes images to 224 × 224 and scales pixel values by 255. VGG19 is indicated by the corn, cotton and potato model filenames; Inception by the tomato filename. Grape architecture and model metadata are unverified.
 
-This is a staged portfolio repository. Original data and trained weights remain on Drive; see `docs/ARTIFACTS.md` when available. Source, dependencies and third-party credits are being reviewed. Model accuracy, end-to-end execution and deployment have not been independently verified. No performance claims are made.
+## Structure
 
-## Responsible use
+- `plant_disease_detection/`: Flask app, HTML templates, top-level CSS/JS, disease and supplement tables.
+- `crop_recommendation/`: Streamlit application, training scripts, tabular crop dataset.
+- `training/`: historical CNN training script.
+- `docs/`: architecture, artifact inventory, setup, security review and credits.
 
-Educational prototype only; predictions require field validation and do not replace agronomic or laboratory advice. Original third-party attributions and dataset licensing must be preserved. This repository does not assert ownership of external models, datasets or templates.
+## Setup and project status
+
+See [local setup](docs/LOCAL_SETUP.md), [artifact inventory](docs/ARTIFACTS.md), and [architecture](docs/ARCHITECTURE.md). Large trained models, image datasets, remaining static assets and virtual environments are not included in Git; obtain them from the original authorized Drive folders. The Flask source was adjusted to read configuration from environment variables and hash passwords; remaining security and runtime issues are documented. No end-to-end run or measured model accuracy has been independently verified.
+
+## Attribution and responsible use
+
+See [credits](docs/CREDITS.md) and [security review](docs/SECURITY.md). This graduation-project collection incorporates third-party work; retain original attributions and verify licenses before public redistribution. Educational use only; model predictions require field validation and are not a substitute for agronomic advice.
