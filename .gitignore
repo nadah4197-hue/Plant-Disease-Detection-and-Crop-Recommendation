@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env38/
+myenv38/
+.env
+.env.*
+!.env.example
+# Model artifacts / local data
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.zip
+*.rar
+datasets/raw/
+data/raw/
+*.db
+*.sqlite*
+plant_disease_detection/static/img/
+# Editor
+.vscode/
+.idea/
+.DS_Store
