@@ -1,0 +1,3 @@
+ # Flask disease detection and crop recommendation
+
+Run from this directory after obtaining the exact original artifacts listed in [ARTIFACTS](../docs/ARTIFACTS.md), installing compatible dependencies, and configuring `DATABASE_URL` and `FLASK_SECRET_KEY` as environment variables. The dependency list is inferred from source imports, not a tested lockfile. The original application requires a compatible database and plan records. Existing plaintext-password accounts require an authorized reset or migration. Password hashing and environment-based configuration replace the original unsafe defaults. This is not production-ready: upload handling, authentication coverage, CSRF, model class mappings and runtime compatibility still require testing.
