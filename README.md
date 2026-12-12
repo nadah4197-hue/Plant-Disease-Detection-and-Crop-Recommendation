@@ -15,14 +15,15 @@ The Flask inference code resizes images to 224 × 224 and scales pixel values by
 
 ## Structure
 
-- `plant_disease_detection/`: Flask app, HTML templates, top-level CSS/JS, disease and supplement tables.
+- `plant_disease_detection/`: Flask app, HTML templates, all original CSS/JS, disease and supplement tables.
 - `crop_recommendation/`: Streamlit application, training scripts, tabular crop dataset.
 - `training/`: historical CNN training script.
 - `docs/`: architecture, artifact inventory, setup, security review and credits.
+- `scripts/restore_artifacts.py`: local restoration utility for original binary assets and model files.
 
 ## Setup and project status
 
-See [local setup](docs/LOCAL_SETUP.md), [artifact inventory](docs/ARTIFACTS.md), and [architecture](docs/ARCHITECTURE.md). Large trained models, image datasets, remaining static assets and virtual environments are not included in Git; obtain them from the original authorized Drive folders. The Flask source was adjusted to read configuration from environment variables and hash passwords; remaining security and runtime issues are documented. No end-to-end run or measured model accuracy has been independently verified.
+See [restore instructions](docs/RESTORE_ARTIFACTS.md), [local setup](docs/LOCAL_SETUP.md), [artifact inventory](docs/ARTIFACTS.md), and [architecture](docs/ARCHITECTURE.md). The restoration manifest lists 77 binary/static assets and 9 trained model files with their original paths and byte sizes. They remain on authorized Drive storage rather than in Git. Download only the listed files, then run the restoration utility. Image training datasets and virtual environments remain outside Git. The Flask source was adjusted to read configuration from environment variables and hash passwords; remaining security and runtime issues are documented. No end-to-end run or measured model accuracy has been independently verified.
 
 ## Attribution and responsible use
 
